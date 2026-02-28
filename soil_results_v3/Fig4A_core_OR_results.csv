@@ -1,0 +1,3 @@
+feature,threshold_median,OR_AG,CI_low,CI_high,p_fisher,a_x1y1,b_x1y0,c_x0y1,d_x0y0
+Invader core (high vs low),0.0,,,,1.0,6,6,0,0
+Lost core (high vs low),0.0,,,,1.0,6,6,0,0
